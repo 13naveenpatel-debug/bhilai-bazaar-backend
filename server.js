@@ -316,4 +316,5 @@ app.get('/admin-dashboard', (req, res) => {
   });
 });
 
-app.listen(3000, () => console.log("Bhilai Bazaar Server Chalu: http://localhost:3000"));
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`Bhilai Bazaar Server Chalu on port ${PORT}`));
